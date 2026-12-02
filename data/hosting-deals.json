@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T07:58:57Z",
+  "lastUpdated": "2026-12-02T09:35:23Z",
   "source": "SkyeFlare Automated Deal Registry",
   "currency": "USD",
   "averageDomainRenewalYearly": 18.99,
@@ -60,7 +60,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-01T07:58:57Z"
+      "lastVerifiedAt": "2026-12-02T09:35:23Z"
     },
     {
       "id": "bluehost",
@@ -182,10 +182,10 @@
       "category": "Managed Cloud WordPress",
       "planName": "StartUp",
       "controlPanel": "Site Tools (Custom)",
-      "introPriceMonthly": 3.99,
+      "introPriceMonthly": 2.99,
       "billingTermMonths": 12,
       "renewalPriceMonthly": 17.99,
-      "discountPercent": 78,
+      "discountPercent": 83,
       "freeDomain": false,
       "freeDomainNote": "Domain registration is not bundled (~$17.99/yr extra)",
       "freeSsl": true,
@@ -199,8 +199,8 @@
       "promoType": "auto_deal",
       "promoCode": null,
       "promoBadgeText": "Auto-Applied Deal",
-      "promoHeadline": "No code needed \u2014 78% off 12-mo StartUp or GrowBig plan applied directly at checkout",
-      "promoTerms": "12-month upfront billing ($47.88). Watch renewal spike: renews at $17.99/mo ($215.88/yr).",
+      "promoHeadline": "No code needed \u2014 83% off 12-mo StartUp or GrowBig plan applied directly at checkout",
+      "promoTerms": "12-month upfront billing ($35.88). Watch renewal spike: renews at $17.99/mo ($215.88/yr).",
       "redemptionSteps": [
         "Click Activate Deal to open SiteGround's official Web Hosting pricing page.",
         "Select StartUp (1 site) or GrowBig (unlimited sites + staging).",
@@ -215,7 +215,7 @@
       "plans": [
         {
           "name": "StartUp",
-          "introPriceMonthly": 3.99,
+          "introPriceMonthly": 2.99,
           "billingTermMonths": 12,
           "renewalPriceMonthly": 17.99,
           "freeDomain": false
@@ -229,7 +229,8 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-01T07:58:57Z"
+      "lastVerifiedAt": "2026-12-02T09:35:23Z",
+      "lastChangeNote": "intro $3.99 -> $2.99"
     },
     {
       "id": "a2hosting",
@@ -286,7 +287,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-01T07:58:57Z"
+      "lastVerifiedAt": "2026-12-02T09:35:23Z"
     },
     {
       "id": "dreamhost",
@@ -296,10 +297,10 @@
       "category": "WordPress & Shared Hosting",
       "planName": "Shared Starter",
       "controlPanel": "DreamHost Panel (Custom)",
-      "introPriceMonthly": 1.99,
+      "introPriceMonthly": 2.89,
       "billingTermMonths": 12,
       "renewalPriceMonthly": 10.99,
-      "discountPercent": 82,
+      "discountPercent": 74,
       "freeDomain": true,
       "freeDomainNote": "Free 1st year with annual or 3-year plans (~$19.99/yr renewal)",
       "freeSsl": true,
@@ -329,7 +330,7 @@
       "plans": [
         {
           "name": "Shared Starter",
-          "introPriceMonthly": 1.99,
+          "introPriceMonthly": 2.89,
           "billingTermMonths": 12,
           "renewalPriceMonthly": 10.99,
           "freeDomain": true
@@ -343,8 +344,8 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-01T07:58:57Z",
-      "lastChangeNote": "intro $2.89 -> $1.99"
+      "lastVerifiedAt": "2026-12-02T09:35:23Z",
+      "lastChangeNote": "intro $1.99 -> $2.89"
     },
     {
       "id": "ionos",
@@ -401,7 +402,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-01T07:58:57Z"
+      "lastVerifiedAt": "2026-12-02T09:35:23Z"
     },
     {
       "id": "cloudways",
@@ -458,7 +459,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-01T07:58:57Z"
+      "lastVerifiedAt": "2026-12-02T09:35:23Z"
     }
   ]
 }
