@@ -221,7 +221,7 @@ function initCookieConsent() {
       <div class="mx-auto flex max-w-6xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p class="text-xs leading-relaxed text-slate-600">
           SkyeFlare uses essential cookies to remember your preferences and supports programmatic advertising partners (such as RevBid).
-          <a href="/privacy-policy.html" class="font-medium text-indigo-700 underline underline-offset-2 hover:text-indigo-800">Privacy Policy</a>.
+          <a href="/privacy-policy" class="font-medium text-indigo-700 underline underline-offset-2 hover:text-indigo-800">Privacy Policy</a>.
         </p>
         <div class="flex flex-wrap items-center gap-2 shrink-0">
           <button type="button" id="sf-cookie-manage" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 sf-transition whitespace-nowrap">
@@ -1295,7 +1295,7 @@ function renderCouponsDirectory() {
 
           <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
             ${renderPromoActionHtml(p)}
-            <a href="/contact.html?report=${encodeURIComponent(p.name)}" class="text-xs text-slate-500 hover:text-slate-900 underline underline-offset-2">
+            <a href="/contact?report=${encodeURIComponent(p.name)}" class="text-xs text-slate-500 hover:text-slate-900 underline underline-offset-2">
               Report expired offer
             </a>
           </div>

@@ -32,7 +32,7 @@ DATA_FILE = ROOT_DIR / "data" / "hosting-deals.json"
 
 USER_AGENT = (
     "Mozilla/5.0 (compatible; SkyeFlareDealMonitor/2.0; "
-    "+https://skyeflare.com/about.html)"
+    "+https://skyeflare.com/about)"
 )
 
 REQUEST_TIMEOUT_SECONDS = 15

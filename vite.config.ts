@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import fs from 'fs';
 import path from 'path';
-import {defineConfig} from 'vite';
+import {defineConfig, type Plugin} from 'vite';
 
 const htmlPages = [
   'index.html',
@@ -13,13 +13,51 @@ const htmlPages = [
   'terms.html',
 ];
 
+const cleanRoutes = new Set(
+  htmlPages
+    .filter((page) => page !== 'index.html')
+    .map((page) => `/${page.replace(/\.html$/, '')}`),
+);
+
+function cleanUrlMiddleware(): Plugin {
+  const rewrite = (
+    req: {url?: string},
+    _res: unknown,
+    next: () => void,
+  ) => {
+    if (req.url) {
+      const [pathname, query] = req.url.split('?');
+      const normalized =
+        pathname.length > 1 && pathname.endsWith('/')
+          ? pathname.slice(0, -1)
+          : pathname;
+      if (cleanRoutes.has(normalized)) {
+        req.url = `${normalized}.html${query ? `?${query}` : ''}`;
+      }
+    }
+    next();
+  };
+
+  return {
+    name: 'clean-url-rewrites',
+    configureServer(server) {
+      server.middlewares.use(rewrite);
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(rewrite);
+    },
+  };
+}
+
 export default defineConfig(() => {
   return {
+    appType: 'mpa' as const,
     plugins: [
+      cleanUrlMiddleware(),
       tailwindcss(),
       {
         name: 'copy-static-site-assets',
-        apply: 'build',
+        apply: 'build' as const,
         closeBundle(error?: Error): void {
           if (error) {
             return;
