@@ -29,6 +29,7 @@ const state = {
   couponFilter: {
     provider: 'all',
     promoType: 'all',
+    sortBy: 'default',
   },
 };
 
@@ -678,15 +679,33 @@ function renderComparisonTable() {
   }
 
   const isRenewalView = state.priceMode === 'renewal';
+  const minTcoCost = Math.min(...sorted.map((item) => computePlanTCO(item, 36, true, avgDom).totalCost));
 
   tbody.innerHTML = sorted
     .map((p) => {
       const tco36 = computePlanTCO(p, 36, true, avgDom);
+      const isLowestTco = Math.abs(tco36.totalCost - minTcoCost) < 0.01;
+      const isFlatRate = p.renewalPriceMonthly === p.introPriceMonthly;
       const mult = (p.renewalPriceMonthly / p.introPriceMonthly).toFixed(1);
       const displayPrice = isRenewalView ? p.renewalPriceMonthly : p.introPriceMonthly;
       const secondaryPrice = isRenewalView
         ? `Intro: ${formatCurrency(p.introPriceMonthly)}/mo (${p.billingTermMonths} mo)`
-        : `Renews: ${formatCurrency(p.renewalPriceMonthly)}/mo (${mult}×)`;
+        : isFlatRate
+          ? `Renews: ${formatCurrency(p.renewalPriceMonthly)}/mo (Flat rate)`
+          : `Renews: ${formatCurrency(p.renewalPriceMonthly)}/mo (${mult}×)`;
+
+      const highlightTag = isLowestTco
+        ? `<div class="mt-0.5 text-[11px] font-semibold text-emerald-700">Lowest 36-Mo TCO</div>`
+        : isFlatRate
+          ? `<div class="mt-0.5 text-[11px] font-semibold text-indigo-700">Zero Renewal Jump</div>`
+          : '';
+
+      const promoSubtext =
+        p.promoType === 'promo_code' && p.promoCode
+          ? `Code: ${escapeHtml(p.promoCode)}`
+          : p.optionalCartCode
+            ? `Auto link + optional ${escapeHtml(p.optionalCartCode)}`
+            : 'Applied on offer link';
 
       return `
         <tr class="border-b border-slate-200 hover:bg-slate-50/80 sf-transition">
@@ -698,6 +717,7 @@ function renderComparisonTable() {
               <div>
                 <div class="font-semibold text-slate-900">${escapeHtml(p.name)}</div>
                 <div class="text-xs text-slate-500">${escapeHtml(p.planName)} &middot; ${escapeHtml(p.controlPanel)}</div>
+                ${highlightTag}
               </div>
             </div>
           </td>
@@ -723,7 +743,7 @@ function renderComparisonTable() {
           </td>
           <td class="px-3 py-4 align-top text-xs">
             <div class="font-medium text-slate-900">${escapeHtml(p.promoBadgeText)}</div>
-            <div class="mt-0.5 max-w-[210px] text-slate-500">${p.promoType === 'promo_code' && p.promoCode ? `Code: ${escapeHtml(p.promoCode)}` : 'Applied on offer link'}</div>
+            <div class="mt-0.5 max-w-[210px] text-slate-500">${promoSubtext}</div>
           </td>
           <td class="py-4 pl-3 pr-4 align-top text-right">
             <div class="flex flex-col items-end gap-1.5">
@@ -901,6 +921,24 @@ function renderCalculator() {
         <div class="font-mono text-xs text-slate-400 tabular-nums">${formatCurrency(res36.effectiveMonthly)}/mo</div>
       </div>
     </div>
+
+    <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 pt-4">
+      <div class="text-xs text-slate-300">
+        ${
+          activeRes.renewalMultiplier <= 1.05
+            ? `<span class="font-semibold text-indigo-300">Flat-rate billing:</span> Renewal stays at ${formatCurrency(selectedPlan.renewalPriceMonthly)}/mo with no Year 2 price spike.`
+            : `<span class="font-semibold text-indigo-300">Renewal notice:</span> Rate increases ${activeRes.renewalMultiplier.toFixed(1)}&times; to ${formatCurrency(selectedPlan.renewalPriceMonthly)}/mo after Month ${selectedPlan.billingTermMonths}.`
+        }
+      </div>
+      <a
+        href="${escapeHtml(provider.officialOfferUrl)}"
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        class="rounded-md bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500 sf-transition whitespace-nowrap shrink-0"
+      >
+        Activate ${escapeHtml(provider.name)} Deal &rarr;
+      </a>
+    </div>
   `;
 
   if (leaderboard) {
@@ -1033,7 +1071,42 @@ function initHomeControls() {
 function renderCouponsDirectory() {
   const grid = document.getElementById('coupons-directory-grid');
   const providerTabs = document.getElementById('coupon-provider-tabs');
+  const summaryBar = document.getElementById('coupons-summary-bar');
+  const sortSelect = document.getElementById('coupon-sort');
   if (!grid || !state.data) return;
+
+  const avgDom = state.data.averageDomainRenewalYearly || 18.99;
+
+  if (summaryBar) {
+    const totalDeals = state.data.providers.length;
+    const promoCodesCount = state.data.providers.filter(
+      (p) => (p.promoType === 'promo_code' && p.promoCode) || p.optionalCartCode
+    ).length;
+    const autoDealsCount = state.data.providers.filter((p) => p.promoType === 'auto_deal').length;
+    const lowestTcoHost = [...state.data.providers].sort(
+      (a, b) => computePlanTCO(a, 36, true, avgDom).totalCost - computePlanTCO(b, 36, true, avgDom).totalCost
+    )[0];
+    const lowestTcoVal = computePlanTCO(lowestTcoHost, 36, true, avgDom).totalCost;
+
+    summaryBar.innerHTML = `
+      <div class="rounded-lg border border-slate-200 bg-white p-4">
+        <div class="text-xs text-slate-500">Verified Offers</div>
+        <div class="mt-1 font-mono text-xl font-bold text-slate-900 tabular-nums">${totalDeals} Active</div>
+      </div>
+      <div class="rounded-lg border border-slate-200 bg-white p-4">
+        <div class="text-xs text-slate-500">Promo / Cart Codes</div>
+        <div class="mt-1 font-mono text-xl font-bold text-indigo-700 tabular-nums">${promoCodesCount} Verified</div>
+      </div>
+      <div class="rounded-lg border border-slate-200 bg-white p-4">
+        <div class="text-xs text-slate-500">Auto-Applied Links</div>
+        <div class="mt-1 font-mono text-xl font-bold text-slate-900 tabular-nums">${autoDealsCount} Hosts</div>
+      </div>
+      <div class="rounded-lg border border-slate-200 bg-white p-4">
+        <div class="text-xs text-slate-500">Lowest 36-Mo TCO</div>
+        <div class="mt-1 font-mono text-xl font-bold text-emerald-700 tabular-nums">${escapeHtml(lowestTcoHost.name)} (${formatCurrency(lowestTcoVal)})</div>
+      </div>
+    `;
+  }
 
   if (providerTabs && !providerTabs.dataset.initialized) {
     providerTabs.dataset.initialized = 'true';
@@ -1084,6 +1157,11 @@ function renderCouponsDirectory() {
         renderCouponsDirectory();
       });
     });
+
+    sortSelect?.addEventListener('change', (e) => {
+      state.couponFilter.sortBy = e.target.value || 'default';
+      renderCouponsDirectory();
+    });
   }
 
   const filtered = state.data.providers.filter((p) => {
@@ -1106,19 +1184,50 @@ function renderCouponsDirectory() {
     return;
   }
 
+  const sortedDeals = [...filtered].sort((a, b) => {
+    if (state.couponFilter.sortBy === 'tco36') {
+      return computePlanTCO(a, 36, true, avgDom).totalCost - computePlanTCO(b, 36, true, avgDom).totalCost;
+    }
+    if (state.couponFilter.sortBy === 'discount') {
+      return (b.discountPercent || 0) - (a.discountPercent || 0);
+    }
+    if (state.couponFilter.sortBy === 'intro') {
+      return a.introPriceMonthly - b.introPriceMonthly;
+    }
+    return 0;
+  });
+
   const fallbackDate = formatDateReadable(state.data.lastUpdated);
 
-  grid.innerHTML = filtered
+  grid.innerHTML = sortedDeals
     .map((p) => {
       const discountLabel =
         p.discountPercent > 0 ? `${p.discountPercent}% Off Intro Term` : 'Flat Monthly Rate';
       const verifiedDate = p.lastVerifiedAt ? formatDateReadable(p.lastVerifiedAt) : fallbackDate;
       const isExpired = String(p.status || '').toLowerCase() === 'expired';
       const statusClass = isExpired ? 'text-red-700 font-semibold' : 'text-emerald-700 font-medium';
+      const tco36 = computePlanTCO(p, 36, true, avgDom);
 
       const stepsHtml = (p.redemptionSteps || [])
         .map((step, i) => `<li class="text-xs leading-relaxed text-slate-600"><span class="font-mono font-semibold text-slate-900">${i + 1}.</span> ${escapeHtml(step)}</li>`)
         .join('');
+
+      const optionalCodeHtml =
+        p.optionalCartCode
+          ? `
+            <div class="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-md border border-indigo-200 bg-indigo-50 px-3 py-2 text-xs">
+              <span class="text-indigo-800">Optional extra cart code: <strong class="font-mono">${escapeHtml(p.optionalCartCode)}</strong></span>
+              <button
+                type="button"
+                data-copy-code="${escapeHtml(p.optionalCartCode)}"
+                data-provider-name="${escapeHtml(p.name)}"
+                class="font-mono font-semibold text-indigo-700 hover:text-indigo-900 underline underline-offset-2"
+              >
+                Copy ${escapeHtml(p.optionalCartCode)}
+              </button>
+            </div>
+          `
+          : '';
 
       const expiredHistory = Array.isArray(p.expiredCoupons) ? p.expiredCoupons : [];
       const expiredHtml =
@@ -1163,7 +1272,19 @@ function renderCouponsDirectory() {
               </div>
             </div>
 
+            <div class="mt-3 grid grid-cols-2 gap-2 rounded-md border border-slate-100 bg-slate-50 px-3 py-2 text-xs">
+              <div>
+                <span class="text-slate-500">36-Mo True Cost:</span>
+                <span class="font-mono font-semibold text-slate-900 tabular-nums"> ${formatCurrency(tco36.totalCost)}</span>
+              </div>
+              <div class="text-right">
+                <span class="text-slate-500">Renewal Jump:</span>
+                <span class="font-mono font-semibold ${tco36.renewalMultiplier > 2 ? 'text-amber-700' : 'text-emerald-700'} tabular-nums"> ${tco36.renewalMultiplier.toFixed(1)}&times;</span>
+              </div>
+            </div>
+
             <p class="mt-3 text-xs text-slate-500">${escapeHtml(p.promoTerms)}</p>
+            ${optionalCodeHtml}
             ${expiredHtml}
 
             <div class="mt-4 rounded-md border border-slate-100 bg-slate-50 p-3.5">
