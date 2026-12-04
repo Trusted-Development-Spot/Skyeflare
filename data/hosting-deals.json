@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T12:25:00Z",
+  "lastUpdated": "2026-12-04T19:57:44Z",
   "source": "SkyeFlare Automated Deal Registry",
   "currency": "USD",
   "averageDomainRenewalYearly": 18.99,
@@ -15,7 +15,7 @@
       "introPriceMonthly": 1.99,
       "billingTermMonths": 48,
       "renewalPriceMonthly": 10.99,
-      "discountPercent": 85,
+      "discountPercent": 82,
       "freeDomain": true,
       "freeDomainNote": "Free 1st year on 12/24/48-mo plans (~$16.99/yr renewal)",
       "freeSsl": true,
@@ -68,7 +68,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T12:25:00Z",
+      "lastVerifiedAt": "2026-12-04T19:57:44Z",
       "lastChangeNote": "Cyber Week: intro $2.49 -> $1.99 (85% off); Business $3.49 -> $2.79"
     },
     {
@@ -97,7 +97,7 @@
       "promoCode": null,
       "optionalCartCode": "SAVE10BH",
       "promoBadgeText": "Auto-Applied Deal (60% Off)",
-      "promoHeadline": "No code needed — up to 60% off 36-mo Starter plan ($3.99/mo) + 1st-year free domain & CDN applied at checkout",
+      "promoHeadline": "No code needed \u2014 up to 60% off 36-mo Starter plan ($3.99/mo) + 1st-year free domain & CDN applied at checkout",
       "promoTerms": "36-month term billed upfront ($143.64). Standard renewal is $9.99/mo (36-mo cycle) or $13.79/mo (annual). Code SAVE10BH may apply to select non-discounted yearly carts.",
       "redemptionSteps": [
         "Click Activate Auto-Deal to visit Bluehost's official WordPress & Shared plan selector.",
@@ -161,7 +161,7 @@
       "promoType": "promo_code",
       "promoCode": "THEGAMESHOST26",
       "promoBadgeText": "Verified Promo Code",
-      "promoHeadline": "Use official Namecheap promo code THEGAMESHOST26 for up to 57%–80% off first-term Stellar shared hosting",
+      "promoHeadline": "Use official Namecheap promo code THEGAMESHOST26 for up to 57%\u201380% off first-term Stellar shared hosting",
       "promoTerms": "Valid for new Stellar shared hosting orders on 1-yr or 2-yr cycles. Renews at $55.88/yr (~$4.66/mo).",
       "redemptionSteps": [
         "Copy code THEGAMESHOST26 using the button above.",
@@ -225,7 +225,7 @@
       "promoType": "auto_deal",
       "promoCode": null,
       "promoBadgeText": "Auto-Applied Deal (83% Off)",
-      "promoHeadline": "No code needed — 83% off 12-mo StartUp ($2.99/mo) or GrowBig ($6.69/mo) applied directly at checkout",
+      "promoHeadline": "No code needed \u2014 83% off 12-mo StartUp ($2.99/mo) or GrowBig ($6.69/mo) applied directly at checkout",
       "promoTerms": "12-month upfront billing ($35.88). Watch renewal spike: renews at $17.99/mo ($215.88/yr) or $14.99/mo on 24-mo renewal.",
       "redemptionSteps": [
         "Click Activate Auto-Deal to open SiteGround's official Web Hosting pricing page.",
@@ -262,7 +262,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T12:25:00Z"
+      "lastVerifiedAt": "2026-12-04T19:57:44Z"
     },
     {
       "id": "a2hosting",
@@ -289,7 +289,7 @@
       "promoType": "auto_deal",
       "promoCode": null,
       "promoBadgeText": "Cyber Week Auto-Deal (89% Off)",
-      "promoHeadline": "Formerly A2 Hosting — Cyber Week 89% off Starter ($1.49/mo for 12 months) + free 1st-year domain & migration",
+      "promoHeadline": "Formerly A2 Hosting \u2014 Cyber Week 89% off Starter ($1.49/mo for 12 months) + free 1st-year domain & migration",
       "promoTerms": "12-month prepay totals $17.88 upfront. Renews at $13.99/mo standard rate starting Month 13.",
       "redemptionSteps": [
         "Click Activate Auto-Deal to visit Hosting.com (formerly A2 Hosting) Cyber Week offers.",
@@ -319,7 +319,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T12:25:00Z",
+      "lastVerifiedAt": "2026-12-04T19:57:44Z",
       "lastChangeNote": "Rebranded to Hosting.com; Cyber Week intro $2.99 -> $1.49 (12-mo), renewal $13.99, free domain included"
     },
     {
@@ -333,7 +333,7 @@
       "introPriceMonthly": 2.89,
       "billingTermMonths": 12,
       "renewalPriceMonthly": 10.99,
-      "discountPercent": 75,
+      "discountPercent": 74,
       "freeDomain": true,
       "freeDomainNote": "Free 1st year with annual plans (~$19.99/yr renewal)",
       "freeSsl": true,
@@ -347,7 +347,7 @@
       "promoType": "auto_deal",
       "promoCode": null,
       "promoBadgeText": "Auto-Applied Deal (75% Off)",
-      "promoHeadline": "No code needed — 75% off Web Hosting Launch ($2.89/mo, 25 websites) + 1st-year free domain & 97-day guarantee",
+      "promoHeadline": "No code needed \u2014 75% off Web Hosting Launch ($2.89/mo, 25 websites) + 1st-year free domain & 97-day guarantee",
       "promoTerms": "Intro rate applies to first 12 months ($34.68 upfront). Auto-renews at $10.99/mo after Year 1.",
       "redemptionSteps": [
         "Click Activate Auto-Deal to open DreamHost's official Shared Hosting offers.",
@@ -377,7 +377,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T12:25:00Z",
+      "lastVerifiedAt": "2026-12-04T19:57:44Z",
       "lastChangeNote": "Updated plan name to Web Hosting Launch (25 websites, 25 GB NVMe SSD)"
     },
     {
@@ -391,7 +391,7 @@
       "introPriceMonthly": 1.0,
       "billingTermMonths": 12,
       "renewalPriceMonthly": 14.0,
-      "discountPercent": 94,
+      "discountPercent": 93,
       "freeDomain": true,
       "freeDomainNote": "Free 1st year included on annual plans (~$17.00/yr renewal)",
       "freeSsl": true,
@@ -405,7 +405,7 @@
       "promoType": "auto_deal",
       "promoCode": null,
       "promoBadgeText": "Auto-Applied Deal (94% Off)",
-      "promoHeadline": "No code needed — $1.00/mo for 12 months on Plus plan (94% off) + free 1st-year domain applied at checkout",
+      "promoHeadline": "No code needed \u2014 $1.00/mo for 12 months on Plus plan (94% off) + free 1st-year domain applied at checkout",
       "promoTerms": "First 12 months total $12.00. Steep renewal jump to $14.00/mo ($168.00/yr) starting Month 13.",
       "redemptionSteps": [
         "Click Activate Auto-Deal to view IONOS's official Web Hosting Plus offer.",
@@ -442,7 +442,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T12:25:00Z",
+      "lastVerifiedAt": "2026-12-04T19:57:44Z",
       "lastChangeNote": "Updated Plus renewal $12.00 -> $14.00/mo (94% off promo); added Essential tier"
     },
     {
@@ -470,7 +470,7 @@
       "promoType": "auto_deal",
       "promoCode": null,
       "promoBadgeText": "Flat Transparent Pricing",
-      "promoHeadline": "Zero renewal trap — flat $11.00/mo DigitalOcean managed cloud + 3-day free trial (no credit card lock-in)",
+      "promoHeadline": "Zero renewal trap \u2014 flat $11.00/mo DigitalOcean managed cloud + 3-day free trial (no credit card lock-in)",
       "promoTerms": "Pay-as-you-go monthly billing stays $11.00/mo in Year 2 and Year 3. First managed migration is free.",
       "redemptionSteps": [
         "Click Activate Auto-Deal to start your 3-day Cloudways trial.",
@@ -500,7 +500,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T12:25:00Z"
+      "lastVerifiedAt": "2026-12-04T19:57:44Z"
     }
   ]
 }
