@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T13:58:00Z",
+  "lastUpdated": "2026-12-04T09:20:03Z",
   "source": "SkyeFlare Automated Deal Registry",
   "currency": "USD",
   "averageDomainRenewalYearly": 18.99,
@@ -60,7 +60,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-03T13:58:00Z"
+      "lastVerifiedAt": "2026-12-04T09:20:03Z"
     },
     {
       "id": "bluehost",
@@ -229,7 +229,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-03T13:58:00Z",
+      "lastVerifiedAt": "2026-12-04T09:20:03Z",
       "lastChangeNote": "intro $3.99 -> $2.99"
     },
     {
@@ -287,7 +287,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-03T13:58:00Z"
+      "lastVerifiedAt": "2026-12-04T09:20:03Z"
     },
     {
       "id": "dreamhost",
@@ -344,7 +344,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-03T13:58:00Z",
+      "lastVerifiedAt": "2026-12-04T09:20:03Z",
       "lastChangeNote": "intro $1.99 -> $2.89"
     },
     {
@@ -402,7 +402,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-03T13:58:00Z"
+      "lastVerifiedAt": "2026-12-04T09:20:03Z"
     },
     {
       "id": "cloudways",
@@ -459,7 +459,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-03T13:58:00Z"
+      "lastVerifiedAt": "2026-12-04T09:20:03Z"
     }
   ]
 }
