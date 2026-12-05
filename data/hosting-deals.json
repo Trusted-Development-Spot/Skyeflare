@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T19:57:44Z",
+  "lastUpdated": "2026-12-05T04:51:48Z",
   "source": "SkyeFlare Automated Deal Registry",
   "currency": "USD",
   "averageDomainRenewalYearly": 18.99,
@@ -68,7 +68,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T19:57:44Z",
+      "lastVerifiedAt": "2026-12-05T04:51:48Z",
       "lastChangeNote": "Cyber Week: intro $2.49 -> $1.99 (85% off); Business $3.49 -> $2.79"
     },
     {
@@ -262,7 +262,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T19:57:44Z"
+      "lastVerifiedAt": "2026-12-05T04:51:48Z"
     },
     {
       "id": "a2hosting",
@@ -319,7 +319,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T19:57:44Z",
+      "lastVerifiedAt": "2026-12-05T04:51:48Z",
       "lastChangeNote": "Rebranded to Hosting.com; Cyber Week intro $2.99 -> $1.49 (12-mo), renewal $13.99, free domain included"
     },
     {
@@ -377,7 +377,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T19:57:44Z",
+      "lastVerifiedAt": "2026-12-05T04:51:48Z",
       "lastChangeNote": "Updated plan name to Web Hosting Launch (25 websites, 25 GB NVMe SSD)"
     },
     {
@@ -442,7 +442,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T19:57:44Z",
+      "lastVerifiedAt": "2026-12-05T04:51:48Z",
       "lastChangeNote": "Updated Plus renewal $12.00 -> $14.00/mo (94% off promo); added Essential tier"
     },
     {
@@ -500,7 +500,7 @@
         }
       ],
       "expiredCoupons": [],
-      "lastVerifiedAt": "2026-12-04T19:57:44Z"
+      "lastVerifiedAt": "2026-12-05T04:51:48Z"
     }
   ]
 }
