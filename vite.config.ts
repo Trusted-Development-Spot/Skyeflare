@@ -73,7 +73,7 @@ export default defineConfig(() => {
             fs.cpSync(srcData, distData, {recursive: true, force: true});
           }
 
-          for (const staticFile of ['CNAME', 'robots.txt', 'sitemap.xml']) {
+          for (const staticFile of ['CNAME', 'robots.txt', 'sitemap.xml', 'ads.txt']) {
             const srcPath = path.resolve(__dirname, staticFile);
             if (fs.existsSync(srcPath)) {
               fs.copyFileSync(srcPath, path.resolve(distDir, staticFile));
