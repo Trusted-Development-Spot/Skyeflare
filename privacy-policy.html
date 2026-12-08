@@ -10,6 +10,9 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
     <title>Privacy Policy – Cookies, Advertising &amp; GDPR Rights | SkyeFlare</title>
     <meta
       name="description"
@@ -28,6 +31,20 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/styles.css" />
+    <!-- PubPremier MI Tracker & Google Publisher Tag -->
+    <script>
+      (function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+      ["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+      function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+      function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+      function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+      window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+      p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+      p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+      p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+      addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+    </script>
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <header class="border-b border-slate-200 bg-white">
@@ -63,69 +80,258 @@
       </div>
     </header>
 
-    <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
-      <div class="text-xs text-slate-500">Effective Date: November 22, 2026</div>
-      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Privacy Policy</h1>
-      <p class="mt-3 text-base leading-relaxed text-slate-600">
-        SkyeFlare (<strong class="text-slate-900">skyeflare.com</strong>) respects your privacy. This policy explains what limited data is processed when you browse our hosting comparisons, use our cost calculators, or interact with advertisements and partner links.
-      </p>
+    <!-- Header Ad Placement -->
+    <div class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-4 sm:px-6">
+        <div id="ad-slot-header" class="ad-slot-frame" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box ad-desktop-only">
+            <div id="gpt-passback4">
+              <script>
+                window.googletag = window.googletag || {cmd: []};
+                googletag.cmd.push(function() {
+                  googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_billboard', [[728, 90], [970, 250], [970, 90]], 'gpt-passback4').addService(googletag.pubads());
+                  googletag.enableServices();
+                  googletag.display('gpt-passback4');
+                });
+              </script>
+            </div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="na-320x100" data-sizes="320x100"></div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-      <div class="mt-8 space-y-6 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 text-sm leading-relaxed text-slate-700">
-        <section>
-          <h2 class="text-base font-bold text-slate-900">1. Information We Collect</h2>
-          <p class="mt-2">
-            SkyeFlare is a static informational web application and does not require user accounts, logins, or payment information. When you contact us via email (<a href="mailto:contact@skyeflare.com" class="text-indigo-700 underline">contact@skyeflare.com</a>), we process only the name, email address, and message content you voluntarily send in order to respond to your inquiry.
-          </p>
-        </section>
+    <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div class="max-w-3xl">
+        <div class="text-xs text-slate-500">Effective Date: November 22, 2026</div>
+        <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Privacy Policy</h1>
+        <p class="mt-3 text-base leading-relaxed text-slate-600">
+          SkyeFlare (<strong class="text-slate-900">skyeflare.com</strong>) respects your privacy. This policy explains what limited data is processed when you browse our hosting comparisons, use our cost calculators, or interact with advertisements and partner links.
+        </p>
+      </div>
 
-        <section>
-          <h2 class="text-base font-bold text-slate-900">2. Cookies &amp; Local Storage</h2>
-          <p class="mt-2">
-            We store your cookie consent selection in browser <code class="font-mono text-xs">localStorage</code> under <code class="font-mono text-xs">skyeflare_cookie_consent_v1</code> so you are not prompted repeatedly on every page view. You can update or withdraw consent at any time:
-          </p>
-          <button
-            type="button"
-            data-open-cookie-settings
-            class="mt-3 rounded-md border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-100 sf-transition"
-          >
-            Manage Cookie Preferences
-          </button>
-        </section>
+      <!-- Ad Slot: Below Hero -->
+      <div class="mt-6">
+        <div class="ad-slot-frame" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box ad-wide-desktop">
+            <div class="pp-hb" data-slot="na-970x250" data-sizes="970x250"></div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="gp-320x100" data-sizes="320x100"></div>
+          </div>
+        </div>
+      </div>
 
-        <section>
-          <h2 class="text-base font-bold text-slate-900">3. Third-Party Advertising Partners (Including RevBid)</h2>
-          <p class="mt-2">
-            To keep our comparison tools free, SkyeFlare partners with programmatic advertising networks, including <strong class="text-slate-900">RevBid</strong> and affiliated demand partners. Where permitted by your consent preferences, third-party ad networks may use cookies, web beacons, or device identifiers to deliver contextual or interest-based advertisements, measure ad impressions, and prevent invalid click fraud.
-          </p>
-          <p class="mt-2">
-            Users in the EEA, UK, or California may decline non-essential advertising cookies via our consent banner or opt out of personalized advertising through industry tools such as the NAI (<span class="font-mono text-xs">optout.networkadvertising.org</span>) or YourOnlineChoices.
-          </p>
-        </section>
+      <section class="mt-8 grid gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-8 space-y-6 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 text-sm leading-relaxed text-slate-700">
+          <section>
+            <h2 class="text-base font-bold text-slate-900">1. Information We Collect</h2>
+            <p class="mt-2">
+              SkyeFlare is a static informational web application and does not require user accounts, logins, or payment information. When you contact us via email (<a href="mailto:contact@skyeflare.com" class="text-indigo-700 underline">contact@skyeflare.com</a>), we process only the name, email address, and message content you voluntarily send in order to respond to your inquiry.
+            </p>
+          </section>
 
-        <section>
-          <h2 class="text-base font-bold text-slate-900">4. Affiliate &amp; Outbound Partner Links</h2>
-          <p class="mt-2">
-            When you click an "Activate Deal" link to visit Hostinger, Bluehost, Namecheap, SiteGround, Hosting.com (A2 Hosting), DreamHost, IONOS, or Cloudways, the destination hosting provider or affiliate network may place a referral tracking cookie to attribute commissions. Once you leave skyeflare.com, the privacy policy of that third-party provider governs any data collected on their site.
-          </p>
-        </section>
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-row">
+              <div class="ad-slot-box">
+                <div id="gpt-passback2">
+                  <script>
+                    window.googletag = window.googletag || {cmd: []};
+                    googletag.cmd.push(function() {
+                      googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle2', [[320, 50], [320, 100], [216, 54], [336, 280]], 'gpt-passback2').addService(googletag.pubads());
+                      googletag.enableServices();
+                      googletag.display('gpt-passback2');
+                    });
+                  </script>
+                </div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="na-336x280" data-sizes="336x280"></div>
+              </div>
+            </div>
+          </div>
 
-        <section>
-          <h2 class="text-base font-bold text-slate-900">5. Analytics &amp; Hosting Infrastructure Logs</h2>
-          <p class="mt-2">
-            Our static hosting infrastructure may collect standard, aggregated HTTP access logs (such as IP address, user-agent, and requested URL) strictly for DDoS protection, uptime monitoring, and aggregate traffic measurement.
-          </p>
-        </section>
+          <section>
+            <h2 class="text-base font-bold text-slate-900">2. Cookies &amp; Local Storage</h2>
+            <p class="mt-2">
+              We store your cookie consent selection in browser <code class="font-mono text-xs">localStorage</code> under <code class="font-mono text-xs">skyeflare_cookie_consent_v1</code> so you are not prompted repeatedly on every page view. You can update or withdraw consent at any time:
+            </p>
+            <button
+              type="button"
+              data-open-cookie-settings
+              class="mt-3 rounded-md border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-100 sf-transition"
+            >
+              Manage Cookie Preferences
+            </button>
+          </section>
 
-        <section>
-          <h2 class="text-base font-bold text-slate-900">6. Your Rights Under GDPR &amp; CCPA/CPRA</h2>
-          <p class="mt-2">
-            Depending on your jurisdiction, you have the right to request access to, correction of, or deletion of personal data you have shared with us, and the right to opt out of the sale or sharing of personal information for cross-context behavioral advertising. To exercise these rights, email <a href="mailto:contact@skyeflare.com" class="text-indigo-700 underline">contact@skyeflare.com</a>.
-          </p>
-        </section>
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-video-wrap">
+                <div class="pp-hb" data-slot="na-video" data-format="video" data-sizes="640x360"></div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="na-728x90" data-sizes="728x90"></div>
+              </div>
+              <div class="ad-slot-box ad-mobile-only">
+                <div class="pp-hb" data-slot="na-320x50" data-sizes="320x50"></div>
+              </div>
+            </div>
+          </div>
+
+          <section>
+            <h2 class="text-base font-bold text-slate-900">3. Third-Party Advertising Partners (Including RevBid &amp; PubPremier)</h2>
+            <p class="mt-2">
+              To keep our comparison tools free, SkyeFlare partners with programmatic advertising networks, including <strong class="text-slate-900">RevBid</strong>, <strong class="text-slate-900">PubPremier</strong>, and affiliated demand partners. Where permitted by your consent preferences, third-party ad networks may use cookies, web beacons, or device identifiers to deliver contextual or interest-based advertisements, measure ad impressions, and prevent invalid click fraud.
+            </p>
+            <p class="mt-2">
+              Users in the EEA, UK, or California may decline non-essential advertising cookies via our consent banner or opt out of personalized advertising through industry tools such as the NAI (<span class="font-mono text-xs">optout.networkadvertising.org</span>) or YourOnlineChoices.
+            </p>
+          </section>
+
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-row">
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="na-300x250" data-sizes="300x250"></div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="gp-336x280" data-sizes="336x280"></div>
+              </div>
+            </div>
+          </div>
+
+          <section>
+            <h2 class="text-base font-bold text-slate-900">4. Affiliate &amp; Outbound Partner Links</h2>
+            <p class="mt-2">
+              When you click an "Activate Deal" link to visit Hostinger, Bluehost, Namecheap, SiteGround, Hosting.com (A2 Hosting), DreamHost, IONOS, or Cloudways, the destination hosting provider or affiliate network may place a referral tracking cookie to attribute commissions. Once you leave skyeflare.com, the privacy policy of that third-party provider governs any data collected on their site.
+            </p>
+          </section>
+
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="na-250x250" data-sizes="250x250"></div>
+            </div>
+          </div>
+
+          <section>
+            <h2 class="text-base font-bold text-slate-900">5. Analytics &amp; Hosting Infrastructure Logs</h2>
+            <p class="mt-2">
+              Our static hosting infrastructure may collect standard, aggregated HTTP access logs (such as IP address, user-agent, and requested URL) strictly for DDoS protection, uptime monitoring, and aggregate traffic measurement.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="text-base font-bold text-slate-900">6. Your Rights Under GDPR &amp; CCPA/CPRA</h2>
+            <p class="mt-2">
+              Depending on your jurisdiction, you have the right to request access to, correction of, or deletion of personal data you have shared with us, and the right to opt out of the sale or sharing of personal information for cross-context behavioral advertising. To exercise these rights, email <a href="mailto:contact@skyeflare.com" class="text-indigo-700 underline">contact@skyeflare.com</a>.
+            </p>
+          </section>
+
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-row">
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="gp-300x250" data-sizes="300x250"></div>
+              </div>
+              <div class="ad-slot-box ad-mobile-only">
+                <div class="pp-hb" data-slot="gp-320x50" data-sizes="320x50"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-6">
+          <div id="ad-slot-sidebar" class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-slot-box">
+              <div id="gpt-passback1">
+                <script>
+                  window.googletag = window.googletag || {cmd: []};
+                  googletag.cmd.push(function() {
+                    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle1', [[200, 200], [300, 50], [300, 100], [300, 250]], 'gpt-passback1').addService(googletag.pubads());
+                    googletag.enableServices();
+                    googletag.display('gpt-passback1');
+                  });
+                </script>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Trust &amp; Resources</h3>
+            <div class="mt-3 flex flex-col gap-2 text-xs font-medium">
+              <a href="/terms" class="text-indigo-700 hover:underline">&rarr; Terms &amp; Affiliate Disclosure</a>
+              <a href="/about" class="text-indigo-700 hover:underline">&rarr; About Our Methodology</a>
+              <a href="/contact" class="text-indigo-700 hover:underline">&rarr; Submit a Privacy Inquiry</a>
+              <a href="/" class="text-indigo-700 hover:underline">&rarr; Back to Hosting Matrix</a>
+            </div>
+          </div>
+
+          <div class="ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="na-300x600" data-sizes="300x600"></div>
+              </div>
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="gp-300x600" data-sizes="300x600"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ad-slot-frame ad-desktop-only ad-sticky-sidebar" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-slot-box">
+                <div id="gpt-passback3">
+                  <script>
+                    window.googletag = window.googletag || {cmd: []};
+                    googletag.cmd.push(function() {
+                      googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_halfpage', [[120, 600], [300, 600], [160, 600]], 'gpt-passback3').addService(googletag.pubads());
+                      googletag.enableServices();
+                      googletag.display('gpt-passback3');
+                    });
+                  </script>
+                </div>
+              </div>
+              <div class="ad-unit-row">
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="na-160x600" data-sizes="160x600"></div>
+                </div>
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="gp-160x600" data-sizes="160x600"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Pre-Footer Ad Band -->
+      <div class="mt-10">
+        <div class="ad-slot-frame ad-wide-desktop" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-unit-stack">
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="gp-970x250" data-sizes="970x250"></div>
+            </div>
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="na-970x90" data-sizes="970x90"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </main>
 
-    <footer class="border-t border-slate-200 bg-white mt-12">
+    <footer class="border-t border-slate-200 bg-white mt-8">
       <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div class="grid gap-8 md:grid-cols-4">
           <div class="md:col-span-2">
@@ -151,6 +357,14 @@
             </ul>
           </div>
         </div>
+
+        <div class="mt-8 ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box">
+            <div class="pp-hb" data-slot="gp-728x90" data-sizes="728x90"></div>
+          </div>
+        </div>
+
         <div class="mt-8 flex flex-col gap-2 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <span>&copy; 2026 SkyeFlare (skyeflare.com). All rights reserved.</span>
           <span>Data synced <span data-last-updated class="font-mono">Dec 4, 2026</span></span>
@@ -158,6 +372,22 @@
       </div>
     </footer>
 
+    <!-- GPT Anchor & Interstitial Out-of-Page Slots -->
+    <script>
+      window.googletag = window.googletag || {cmd: []};
+      googletag.cmd.push(function() {
+        var anchorSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_anchor', googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR);
+        if (anchorSlot) { anchorSlot.addService(googletag.pubads()); }
+        var interstitialSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_interstitial', googletag.enums.OutOfPageFormat.INTERSTITIAL);
+        if (interstitialSlot) { interstitialSlot.addService(googletag.pubads()); }
+        googletag.pubads().set('page_url', 'https://skyeflare.com');
+        googletag.pubads().enableSingleRequest();
+        googletag.enableServices();
+        if (anchorSlot) { googletag.display(anchorSlot); }
+        if (interstitialSlot) { googletag.display(interstitialSlot); }
+      });
+    </script>
+    <script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
     <script type="module" src="/assets/app.js"></script>
   </body>
 </html>

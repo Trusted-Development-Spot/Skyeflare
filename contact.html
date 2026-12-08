@@ -10,6 +10,9 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
     <title>Contact SkyeFlare – Report Expired Coupons &amp; Editorial Inquiries</title>
     <meta
       name="description"
@@ -32,6 +35,20 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/styles.css" />
+    <!-- PubPremier MI Tracker & Google Publisher Tag -->
+    <script>
+      (function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+      ["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+      function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+      function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+      function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+      window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+      p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+      p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+      p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+      addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+    </script>
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <header class="border-b border-slate-200 bg-white">
@@ -67,7 +84,31 @@
       </div>
     </header>
 
-    <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+    <!-- Header Ad Placement -->
+    <div class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-4 sm:px-6">
+        <div id="ad-slot-header" class="ad-slot-frame" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box ad-desktop-only">
+            <div id="gpt-passback4">
+              <script>
+                window.googletag = window.googletag || {cmd: []};
+                googletag.cmd.push(function() {
+                  googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_billboard', [[728, 90], [970, 250], [970, 90]], 'gpt-passback4').addService(googletag.pubads());
+                  googletag.enableServices();
+                  googletag.display('gpt-passback4');
+                });
+              </script>
+            </div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="na-320x100" data-sizes="320x100"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <div class="max-w-2xl">
         <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Contact SkyeFlare</h1>
         <p class="mt-3 text-base leading-relaxed text-slate-600">
@@ -75,73 +116,174 @@
         </p>
       </div>
 
-      <div class="mt-8 grid gap-8 md:grid-cols-12">
-        <div class="md:col-span-7 rounded-xl border border-slate-200 bg-white p-6">
-          <form id="sf-contact-form" novalidate class="space-y-4">
-            <div>
-              <label for="contact-topic" class="block text-xs font-semibold text-slate-700">Inquiry Type</label>
-              <select id="contact-topic" class="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none">
-                <option value="general">General Editorial / Partnership Inquiry</option>
-                <option value="expired-coupon">Report Expired Coupon or Price Change</option>
-                <option value="privacy">GDPR / CCPA Data Request</option>
-              </select>
+      <!-- Ad Slot: Below Hero -->
+      <div class="mt-6">
+        <div class="ad-slot-frame" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box ad-wide-desktop">
+            <div class="pp-hb" data-slot="na-970x250" data-sizes="970x250"></div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="gp-320x100" data-sizes="320x100"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="rounded-xl border border-slate-200 bg-white p-6">
+            <form id="sf-contact-form" novalidate class="space-y-4">
+              <div>
+                <label for="contact-topic" class="block text-xs font-semibold text-slate-700">Inquiry Type</label>
+                <select id="contact-topic" class="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none">
+                  <option value="general">General Editorial / Partnership Inquiry</option>
+                  <option value="expired-coupon">Report Expired Coupon or Price Change</option>
+                  <option value="privacy">GDPR / CCPA Data Request</option>
+                </select>
+              </div>
+
+              <div id="contact-provider-wrap" class="hidden">
+                <label for="contact-provider" class="block text-xs font-semibold text-slate-700">Hosting Provider Affected</label>
+                <input
+                  type="text"
+                  id="contact-provider"
+                  placeholder="e.g., Namecheap, Hostinger, Bluehost"
+                  class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="contact-name" class="block text-xs font-semibold text-slate-700">Your Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  required
+                  placeholder="Alex Rivera"
+                  class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="contact-email" class="block text-xs font-semibold text-slate-700">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  required
+                  placeholder="you@example.com"
+                  class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-xs font-semibold text-slate-700">Message</label>
+                <textarea
+                  id="contact-message"
+                  rows="5"
+                  required
+                  placeholder="Share the plan name, checkout price observed, or question..."
+                  class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="rounded-md bg-indigo-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-800 sf-transition"
+              >
+                Prepare Message
+              </button>
+
+              <div id="contact-form-status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Ad Slot: Below Form -->
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-row">
+              <div class="ad-slot-box">
+                <div id="gpt-passback2">
+                  <script>
+                    window.googletag = window.googletag || {cmd: []};
+                    googletag.cmd.push(function() {
+                      googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle2', [[320, 50], [320, 100], [216, 54], [336, 280]], 'gpt-passback2').addService(googletag.pubads());
+                      googletag.enableServices();
+                      googletag.display('gpt-passback2');
+                    });
+                  </script>
+                </div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="na-336x280" data-sizes="336x280"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
+            <h2 class="text-base font-bold text-slate-900">Direct Editorial &amp; Deal Verification Guidelines</h2>
+            <p class="text-sm leading-relaxed text-slate-600">
+              Official email for deal verification, corrections, advertising compliance, and privacy inquiries:
+              <a href="mailto:contact@skyeflare.com" class="font-mono font-semibold text-indigo-700 hover:underline">contact@skyeflare.com</a>.
+            </p>
+
+            <div class="ad-slot-frame" aria-label="Advertisement">
+              <span class="ad-label">ADVERTISEMENT</span>
+              <div class="ad-unit-stack">
+                <div class="ad-video-wrap">
+                  <div class="pp-hb" data-slot="na-video" data-format="video" data-sizes="640x360"></div>
+                </div>
+                <div class="ad-slot-box ad-desktop-only">
+                  <div class="pp-hb" data-slot="na-728x90" data-sizes="728x90"></div>
+                </div>
+                <div class="ad-slot-box ad-mobile-only">
+                  <div class="pp-hb" data-slot="na-320x50" data-sizes="320x50"></div>
+                </div>
+              </div>
             </div>
 
-            <div id="contact-provider-wrap" class="hidden">
-              <label for="contact-provider" class="block text-xs font-semibold text-slate-700">Hosting Provider Affected</label>
-              <input
-                type="text"
-                id="contact-provider"
-                placeholder="e.g., Namecheap, Hostinger, Bluehost"
-                class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-              />
+            <p class="text-sm leading-relaxed text-slate-600">
+              Our automated sync checks provider pages every 24 hours, but seasonal flash sales can shift mid-day. Include the provider name and observed checkout rate so we can verify and update <code class="font-mono text-slate-800">hosting-deals.json</code> promptly.
+            </p>
+
+            <div class="ad-slot-frame" aria-label="Advertisement">
+              <span class="ad-label">ADVERTISEMENT</span>
+              <div class="ad-unit-row">
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="na-300x250" data-sizes="300x250"></div>
+                </div>
+                <div class="ad-slot-box ad-desktop-only">
+                  <div class="pp-hb" data-slot="gp-336x280" data-sizes="336x280"></div>
+                </div>
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="na-250x250" data-sizes="250x250"></div>
+                </div>
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="gp-300x250" data-sizes="300x250"></div>
+                </div>
+                <div class="ad-slot-box ad-mobile-only">
+                  <div class="pp-hb" data-slot="gp-320x50" data-sizes="320x50"></div>
+                </div>
+              </div>
             </div>
-
-            <div>
-              <label for="contact-name" class="block text-xs font-semibold text-slate-700">Your Name</label>
-              <input
-                type="text"
-                id="contact-name"
-                required
-                placeholder="Alex Rivera"
-                class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-              />
-            </div>
-
-            <div>
-              <label for="contact-email" class="block text-xs font-semibold text-slate-700">Email Address</label>
-              <input
-                type="email"
-                id="contact-email"
-                required
-                placeholder="you@example.com"
-                class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-              />
-            </div>
-
-            <div>
-              <label for="contact-message" class="block text-xs font-semibold text-slate-700">Message</label>
-              <textarea
-                id="contact-message"
-                rows="5"
-                required
-                placeholder="Share the plan name, checkout price observed, or question..."
-                class="mt-1.5 w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
-              ></textarea>
-            </div>
-
-            <button
-              type="submit"
-              class="rounded-md bg-indigo-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-800 sf-transition"
-            >
-              Prepare Message
-            </button>
-
-            <div id="contact-form-status" aria-live="polite"></div>
-          </form>
+          </div>
         </div>
 
-        <aside class="md:col-span-5 space-y-5">
+        <aside class="lg:col-span-4 space-y-6">
+          <div id="ad-slot-sidebar" class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-slot-box">
+              <div id="gpt-passback1">
+                <script>
+                  window.googletag = window.googletag || {cmd: []};
+                  googletag.cmd.push(function() {
+                    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle1', [[200, 200], [300, 50], [300, 100], [300, 250]], 'gpt-passback1').addService(googletag.pubads());
+                    googletag.enableServices();
+                    googletag.display('gpt-passback1');
+                  });
+                </script>
+              </div>
+            </div>
+          </div>
+
           <div class="rounded-xl border border-slate-200 bg-white p-6">
             <h2 class="text-sm font-bold text-slate-900">Direct Editorial Contact</h2>
             <p class="mt-2 text-xs leading-relaxed text-slate-600">
@@ -152,17 +294,63 @@
             </a>
           </div>
 
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
-            <h2 class="text-sm font-bold text-slate-900">Report an Expired Deal</h2>
-            <p class="mt-2 text-xs leading-relaxed text-slate-600">
-              Our automated sync checks provider pages every 24 hours, but seasonal flash sales can shift mid-day. Include the provider name and observed checkout rate so we can verify and update <code class="font-mono text-slate-800">hosting-deals.json</code> promptly.
-            </p>
+          <div class="ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="na-300x600" data-sizes="300x600"></div>
+              </div>
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="gp-300x600" data-sizes="300x600"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ad-slot-frame ad-desktop-only ad-sticky-sidebar" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-slot-box">
+                <div id="gpt-passback3">
+                  <script>
+                    window.googletag = window.googletag || {cmd: []};
+                    googletag.cmd.push(function() {
+                      googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_halfpage', [[120, 600], [300, 600], [160, 600]], 'gpt-passback3').addService(googletag.pubads());
+                      googletag.enableServices();
+                      googletag.display('gpt-passback3');
+                    });
+                  </script>
+                </div>
+              </div>
+              <div class="ad-unit-row">
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="na-160x600" data-sizes="160x600"></div>
+                </div>
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="gp-160x600" data-sizes="160x600"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </aside>
       </div>
+
+      <!-- Pre-Footer Ad Band -->
+      <div class="mt-10">
+        <div class="ad-slot-frame ad-wide-desktop" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-unit-stack">
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="gp-970x250" data-sizes="970x250"></div>
+            </div>
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="na-970x90" data-sizes="970x90"></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </main>
 
-    <footer class="border-t border-slate-200 bg-white mt-12">
+    <footer class="border-t border-slate-200 bg-white mt-8">
       <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div class="grid gap-8 md:grid-cols-4">
           <div class="md:col-span-2">
@@ -188,6 +376,14 @@
             </ul>
           </div>
         </div>
+
+        <div class="mt-8 ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box">
+            <div class="pp-hb" data-slot="gp-728x90" data-sizes="728x90"></div>
+          </div>
+        </div>
+
         <div class="mt-8 flex flex-col gap-2 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <span>&copy; 2026 SkyeFlare (skyeflare.com). All rights reserved.</span>
           <span>Data synced <span data-last-updated class="font-mono">Dec 4, 2026</span></span>
@@ -195,6 +391,22 @@
       </div>
     </footer>
 
+    <!-- GPT Anchor & Interstitial Out-of-Page Slots -->
+    <script>
+      window.googletag = window.googletag || {cmd: []};
+      googletag.cmd.push(function() {
+        var anchorSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_anchor', googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR);
+        if (anchorSlot) { anchorSlot.addService(googletag.pubads()); }
+        var interstitialSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_interstitial', googletag.enums.OutOfPageFormat.INTERSTITIAL);
+        if (interstitialSlot) { interstitialSlot.addService(googletag.pubads()); }
+        googletag.pubads().set('page_url', 'https://skyeflare.com');
+        googletag.pubads().enableSingleRequest();
+        googletag.enableServices();
+        if (anchorSlot) { googletag.display(anchorSlot); }
+        if (interstitialSlot) { googletag.display(interstitialSlot); }
+      });
+    </script>
+    <script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
     <script type="module" src="/assets/app.js"></script>
   </body>
 </html>

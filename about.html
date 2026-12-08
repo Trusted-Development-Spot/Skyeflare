@@ -10,6 +10,9 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
     <title>About SkyeFlare – Automated Deal Tracking &amp; Editorial Independence</title>
     <meta
       name="description"
@@ -32,6 +35,20 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/styles.css" />
+    <!-- PubPremier MI Tracker & Google Publisher Tag -->
+    <script>
+      (function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+      ["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+      function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+      function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+      function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+      window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+      p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+      p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+      p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+      addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+    </script>
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <header class="border-b border-slate-200 bg-white">
@@ -67,51 +84,233 @@
       </div>
     </header>
 
-    <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
-      <div class="text-xs text-slate-500">
-        About SkyeFlare &middot; Registry synced <span data-last-updated class="font-mono">Dec 4, 2026</span>
+    <!-- Header Ad Placement -->
+    <div class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-4 sm:px-6">
+        <div id="ad-slot-header" class="ad-slot-frame" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box ad-desktop-only">
+            <div id="gpt-passback4">
+              <script>
+                window.googletag = window.googletag || {cmd: []};
+                googletag.cmd.push(function() {
+                  googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_billboard', [[728, 90], [970, 250], [970, 90]], 'gpt-passback4').addService(googletag.pubads());
+                  googletag.enableServices();
+                  googletag.display('gpt-passback4');
+                });
+              </script>
+            </div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="na-320x100" data-sizes="320x100"></div>
+          </div>
+        </div>
       </div>
-      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-        Built to Make Hosting Renewal Math Impossible to Hide
-      </h1>
-      <p class="mt-4 text-base leading-relaxed text-slate-600">
-        SkyeFlare (skyeflare.com) is an independent web hosting comparison utility, 1-to-3 year Total Cost of Ownership (TCO) calculator, and active promotional deal tracker. We do not operate servers or sell hosting plans of our own.
-      </p>
+    </div>
 
-      <div class="mt-10 space-y-8">
-        <section class="rounded-xl border border-slate-200 bg-white p-6">
-          <h2 class="text-lg font-bold text-slate-900">01. How Our Automated Deal-Tracking Pipeline Works</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600">
-            Every 24 hours, an automated GitHub Actions verification job runs <code class="font-mono text-xs text-slate-800">scripts/update_deals.py</code> against official public offer pages for Hostinger, Bluehost, Namecheap, SiteGround, Hosting.com (formerly A2 Hosting), DreamHost, IONOS, and Cloudways.
-          </p>
-          <ul class="mt-3 space-y-2 text-sm text-slate-600">
-            <li>&bull; <strong>Schema Validation:</strong> Every update checks that introductory rate, billing term length, renewal rate, and money-back guarantee fields pass strict bounds validation before touching <code class="font-mono text-xs text-slate-800">data/hosting-deals.json</code>.</li>
-            <li>&bull; <strong>Fallback Preservation:</strong> If an upstream provider temporarily blocks automated requests or returns an incomplete response, SkyeFlare preserves the last verified baseline rather than displaying broken prices.</li>
-            <li>&bull; <strong>Zero Fake Codes:</strong> We explicitly separate verified alphanumeric codes (such as Namecheap's monthly promo hub) from auto-applied checkout offers.</li>
-          </ul>
-        </section>
+    <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div class="max-w-3xl">
+        <div class="text-xs text-slate-500">
+          About SkyeFlare &middot; Registry synced <span data-last-updated class="font-mono">Dec 4, 2026</span>
+        </div>
+        <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          Built to Make Hosting Renewal Math Impossible to Hide
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-slate-600">
+          SkyeFlare (skyeflare.com) is an independent web hosting comparison utility, 1-to-3 year Total Cost of Ownership (TCO) calculator, and active promotional deal tracker. We do not operate servers or sell hosting plans of our own.
+        </p>
+      </div>
 
-        <section class="rounded-xl border border-slate-200 bg-white p-6">
-          <h2 class="text-lg font-bold text-slate-900">02. Editorial Independence &amp; Ranking Methodology</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600">
-            Our Smart Filter &amp; Recommendation Engine ranks matching providers mathematically by 36-month total cost (introductory term + subsequent renewal months + standard domain renewal after Year 1), resource fit, and renewal stability. Providers cannot pay to override TCO calculations or conceal their renewal rates.
-          </p>
-        </section>
+      <!-- Ad Slot: Below Hero -->
+      <div class="mt-6">
+        <div class="ad-slot-frame" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box ad-wide-desktop">
+            <div class="pp-hb" data-slot="na-970x250" data-sizes="970x250"></div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="gp-320x100" data-sizes="320x100"></div>
+          </div>
+        </div>
+      </div>
 
-        <section class="rounded-xl border border-slate-200 bg-white p-6">
-          <h2 class="text-lg font-bold text-slate-900">03. Affiliate &amp; Advertising Disclosure</h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600">
-            SkyeFlare remains free to use because it is supported by two transparent revenue streams:
-          </p>
-          <ul class="mt-3 space-y-2 text-sm text-slate-600">
-            <li>&bull; <strong>Affiliate Links:</strong> Outbound "Activate Deal" links may earn SkyeFlare a referral commission from the hosting provider at zero additional cost to you.</li>
-            <li>&bull; <strong>Programmatic Advertising:</strong> We display clearly labeled, non-intrusive display advertisements through vetted ad partners (such as RevBid). Ad placements never cover interactive buttons or influence comparison rankings.</li>
-          </ul>
-        </section>
+      <section class="mt-8 grid gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-8 space-y-6">
+          <section class="rounded-xl border border-slate-200 bg-white p-6">
+            <h2 class="text-lg font-bold text-slate-900">01. How Our Automated Deal-Tracking Pipeline Works</h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Every 24 hours, an automated GitHub Actions verification job runs <code class="font-mono text-xs text-slate-800">scripts/update_deals.py</code> against official public offer pages for Hostinger, Bluehost, Namecheap, SiteGround, Hosting.com (formerly A2 Hosting), DreamHost, IONOS, and Cloudways.
+            </p>
+            <ul class="mt-3 space-y-2 text-sm text-slate-600">
+              <li>&bull; <strong>Schema Validation:</strong> Every update checks that introductory rate, billing term length, renewal rate, and money-back guarantee fields pass strict bounds validation before touching <code class="font-mono text-xs text-slate-800">data/hosting-deals.json</code>.</li>
+              <li>&bull; <strong>Fallback Preservation:</strong> If an upstream provider temporarily blocks automated requests or returns an incomplete response, SkyeFlare preserves the last verified baseline rather than displaying broken prices.</li>
+              <li>&bull; <strong>Zero Fake Codes:</strong> We explicitly separate verified alphanumeric codes (such as Namecheap's monthly promo hub) from auto-applied checkout offers.</li>
+            </ul>
+          </section>
+
+          <!-- Ad Slot: Between Section 01 & Section 02 -->
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-row">
+              <div class="ad-slot-box">
+                <div id="gpt-passback2">
+                  <script>
+                    window.googletag = window.googletag || {cmd: []};
+                    googletag.cmd.push(function() {
+                      googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle2', [[320, 50], [320, 100], [216, 54], [336, 280]], 'gpt-passback2').addService(googletag.pubads());
+                      googletag.enableServices();
+                      googletag.display('gpt-passback2');
+                    });
+                  </script>
+                </div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="na-336x280" data-sizes="336x280"></div>
+              </div>
+            </div>
+          </div>
+
+          <section class="rounded-xl border border-slate-200 bg-white p-6">
+            <h2 class="text-lg font-bold text-slate-900">02. Editorial Independence &amp; Ranking Methodology</h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Our Smart Filter &amp; Recommendation Engine ranks matching providers mathematically by 36-month total cost (introductory term + subsequent renewal months + standard domain renewal after Year 1), resource fit, and renewal stability. Providers cannot pay to override TCO calculations or conceal their renewal rates.
+            </p>
+          </section>
+
+          <!-- Ad Slot: Between Section 02 & Section 03 (Video + Desktop Banner) -->
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-video-wrap">
+                <div class="pp-hb" data-slot="na-video" data-format="video" data-sizes="640x360"></div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="na-728x90" data-sizes="728x90"></div>
+              </div>
+              <div class="ad-slot-box ad-mobile-only">
+                <div class="pp-hb" data-slot="na-320x50" data-sizes="320x50"></div>
+              </div>
+            </div>
+          </div>
+
+          <section class="rounded-xl border border-slate-200 bg-white p-6">
+            <h2 class="text-lg font-bold text-slate-900">03. Affiliate &amp; Advertising Disclosure</h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              SkyeFlare remains free to use because it is supported by two transparent revenue streams:
+            </p>
+            <ul class="mt-3 space-y-2 text-sm text-slate-600">
+              <li>&bull; <strong>Affiliate Links:</strong> Outbound "Activate Deal" links may earn SkyeFlare a referral commission from the hosting provider at zero additional cost to you.</li>
+              <li>&bull; <strong>Programmatic Advertising:</strong> We display clearly labeled, non-intrusive display advertisements through vetted ad partners (such as RevBid). Ad placements never cover interactive buttons or influence comparison rankings.</li>
+            </ul>
+          </section>
+
+          <!-- Ad Slot: Below Section 03 -->
+          <div class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-row">
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="na-300x250" data-sizes="300x250"></div>
+              </div>
+              <div class="ad-slot-box ad-desktop-only">
+                <div class="pp-hb" data-slot="gp-336x280" data-sizes="336x280"></div>
+              </div>
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="na-250x250" data-sizes="250x250"></div>
+              </div>
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="gp-300x250" data-sizes="300x250"></div>
+              </div>
+              <div class="ad-slot-box ad-mobile-only">
+                <div class="pp-hb" data-slot="gp-320x50" data-sizes="320x50"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-6">
+          <div id="ad-slot-sidebar" class="ad-slot-frame" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-slot-box">
+              <div id="gpt-passback1">
+                <script>
+                  window.googletag = window.googletag || {cmd: []};
+                  googletag.cmd.push(function() {
+                    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle1', [[200, 200], [300, 50], [300, 100], [300, 250]], 'gpt-passback1').addService(googletag.pubads());
+                    googletag.enableServices();
+                    googletag.display('gpt-passback1');
+                  });
+                </script>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Explore SkyeFlare</h3>
+            <div class="mt-3 flex flex-col gap-2 text-xs font-medium">
+              <a href="/" class="text-indigo-700 hover:underline">&rarr; Full 8-Host Comparison Matrix</a>
+              <a href="/hostinger-vs-bluehost" class="text-indigo-700 hover:underline">&rarr; Hostinger vs. Bluehost Audit</a>
+              <a href="/coupons" class="text-indigo-700 hover:underline">&rarr; Active Hosting Coupons</a>
+              <a href="/contact" class="text-indigo-700 hover:underline">&rarr; Contact Editorial Team</a>
+            </div>
+          </div>
+
+          <div class="ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="na-300x600" data-sizes="300x600"></div>
+              </div>
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="gp-300x600" data-sizes="300x600"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ad-slot-frame ad-desktop-only ad-sticky-sidebar" aria-label="Advertisement">
+            <span class="ad-label">ADVERTISEMENT</span>
+            <div class="ad-unit-stack">
+              <div class="ad-slot-box">
+                <div id="gpt-passback3">
+                  <script>
+                    window.googletag = window.googletag || {cmd: []};
+                    googletag.cmd.push(function() {
+                      googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_halfpage', [[120, 600], [300, 600], [160, 600]], 'gpt-passback3').addService(googletag.pubads());
+                      googletag.enableServices();
+                      googletag.display('gpt-passback3');
+                    });
+                  </script>
+                </div>
+              </div>
+              <div class="ad-unit-row">
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="na-160x600" data-sizes="160x600"></div>
+                </div>
+                <div class="ad-slot-box">
+                  <div class="pp-hb" data-slot="gp-160x600" data-sizes="160x600"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Pre-Footer Ad Band -->
+      <div class="mt-10">
+        <div class="ad-slot-frame ad-wide-desktop" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-unit-stack">
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="gp-970x250" data-sizes="970x250"></div>
+            </div>
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="na-970x90" data-sizes="970x90"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </main>
 
-    <footer class="border-t border-slate-200 bg-white mt-12">
+    <footer class="border-t border-slate-200 bg-white mt-8">
       <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div class="grid gap-8 md:grid-cols-4">
           <div class="md:col-span-2">
@@ -137,6 +336,14 @@
             </ul>
           </div>
         </div>
+
+        <div class="mt-8 ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-slot-box">
+            <div class="pp-hb" data-slot="gp-728x90" data-sizes="728x90"></div>
+          </div>
+        </div>
+
         <div class="mt-8 flex flex-col gap-2 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <span>&copy; 2026 SkyeFlare (skyeflare.com). All rights reserved.</span>
           <span>Data synced <span data-last-updated class="font-mono">Dec 4, 2026</span></span>
@@ -144,6 +351,22 @@
       </div>
     </footer>
 
+    <!-- GPT Anchor & Interstitial Out-of-Page Slots -->
+    <script>
+      window.googletag = window.googletag || {cmd: []};
+      googletag.cmd.push(function() {
+        var anchorSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_anchor', googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR);
+        if (anchorSlot) { anchorSlot.addService(googletag.pubads()); }
+        var interstitialSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_interstitial', googletag.enums.OutOfPageFormat.INTERSTITIAL);
+        if (interstitialSlot) { interstitialSlot.addService(googletag.pubads()); }
+        googletag.pubads().set('page_url', 'https://skyeflare.com');
+        googletag.pubads().enableSingleRequest();
+        googletag.enableServices();
+        if (anchorSlot) { googletag.display(anchorSlot); }
+        if (interstitialSlot) { googletag.display(interstitialSlot); }
+      });
+    </script>
+    <script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
     <script type="module" src="/assets/app.js"></script>
   </body>
 </html>

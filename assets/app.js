@@ -143,9 +143,13 @@ async function copyPromoCode(code, providerName) {
 /* ---------- Data Loader ---------- */
 
 async function loadDealsData() {
+  const cacheBust = Date.now();
   for (const url of DATA_URLS) {
     try {
-      const response = await fetch(url, { cache: 'no-cache' });
+      const response = await fetch(`${url}?v=${cacheBust}`, {
+        cache: 'no-store',
+        headers: { 'Cache-Control': 'no-cache', Pragma: 'no-cache' },
+      });
       if (response.ok) {
         const json = await response.json();
         if (json && Array.isArray(json.providers)) {
