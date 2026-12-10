@@ -13,19 +13,19 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <title>About SkyeFlare – Automated Deal Tracking &amp; Editorial Independence</title>
+    <title>About SkyeFlare – Hosting Deal Verification &amp; Editorial Independence</title>
     <meta
       name="description"
-      content="Learn how SkyeFlare monitors hosting intro and renewal prices every 24 hours, verifies promo terms, and funds free tools through transparent affiliate and ad partnerships."
+      content="Learn how SkyeFlare verifies hosting intro and renewal prices, audits promo terms, and funds free tools through transparent affiliate and ad partnerships."
     />
     <link rel="canonical" href="https://skyeflare.com/about" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="SkyeFlare" />
     <meta property="og:url" content="https://skyeflare.com/about" />
-    <meta property="og:title" content="About SkyeFlare – Automated Deal Tracking &amp; Editorial Independence" />
+    <meta property="og:title" content="About SkyeFlare – Hosting Deal Verification &amp; Editorial Independence" />
     <meta
       property="og:description"
-      content="How SkyeFlare's automated deal-tracking pipeline works, our ranking math, and affiliate disclosure."
+      content="How SkyeFlare's manual deal verification pipeline works, our ranking math, and affiliate disclosure."
     />
     <meta name="twitter:card" content="summary" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -112,7 +112,7 @@
             <div class="pp-hb" data-slot="pp-728x90" data-sizes="728x90"></div>
           </div>
           <div class="ad-slot-box ad-mobile-only">
-            <div class="pp-hb" data-slot="na-320x100" data-sizes="320x100"></div>
+            <div class="pp-hb" data-slot="pp-320x50" data-sizes="320x50"></div>
           </div>
         </div>
       </div>
@@ -133,23 +133,17 @@
 
       <!-- Ad Slots: Below Hero -->
       <div class="mt-6 space-y-4">
-        <div class="ad-slot-frame" aria-label="Advertisement">
+        <div class="ad-slot-frame ad-wide-desktop" aria-label="Advertisement">
           <span class="ad-label">ADVERTISEMENT</span>
-          <div class="ad-slot-box ad-wide-desktop">
+          <div class="ad-slot-box">
             <div class="pp-hb" data-slot="pp-970x250" data-sizes="970x250"></div>
-          </div>
-          <div class="ad-slot-box ad-mobile-only">
-            <div class="pp-hb" data-slot="pp-320x50" data-sizes="320x50"></div>
           </div>
         </div>
 
-        <div class="ad-slot-frame" aria-label="Advertisement">
+        <div class="ad-slot-frame ad-mobile-only" aria-label="Advertisement">
           <span class="ad-label">ADVERTISEMENT</span>
-          <div class="ad-slot-box ad-wide-desktop">
-            <div class="pp-hb" data-slot="na-970x250" data-sizes="970x250"></div>
-          </div>
-          <div class="ad-slot-box ad-mobile-only">
-            <div class="pp-hb" data-slot="gp-320x100" data-sizes="320x100"></div>
+          <div class="ad-slot-box">
+            <div class="pp-hb" data-slot="pp-320x100" data-sizes="320x100"></div>
           </div>
         </div>
       </div>
@@ -157,13 +151,13 @@
       <section class="mt-8 grid gap-8 lg:grid-cols-12">
         <div class="lg:col-span-8 space-y-6">
           <section class="rounded-xl border border-slate-200 bg-white p-6">
-            <h2 class="text-lg font-bold text-slate-900">01. How Our Automated Deal-Tracking Pipeline Works</h2>
+            <h2 class="text-lg font-bold text-slate-900">01. How Our Deal Verification Registry Works</h2>
             <p class="mt-2 text-sm leading-relaxed text-slate-600">
-              Every 24 hours, an automated GitHub Actions verification job runs <code class="font-mono text-xs text-slate-800">scripts/update_deals.py</code> against official public offer pages for Hostinger, Bluehost, Namecheap, SiteGround, Hosting.com (formerly A2 Hosting), DreamHost, IONOS, and Cloudways.
+              SkyeFlare maintains a manually reviewed pricing and promo registry (<code class="font-mono text-xs text-slate-800">data/hosting-deals.json</code>) covering official offer pages for Hostinger, Bluehost, Namecheap, SiteGround, Hosting.com (formerly A2 Hosting), DreamHost, IONOS, and Cloudways.
             </p>
             <ul class="mt-3 space-y-2 text-sm text-slate-600">
-              <li>&bull; <strong>Schema Validation:</strong> Every update checks that introductory rate, billing term length, renewal rate, and money-back guarantee fields pass strict bounds validation before touching <code class="font-mono text-xs text-slate-800">data/hosting-deals.json</code>.</li>
-              <li>&bull; <strong>Fallback Preservation:</strong> If an upstream provider temporarily blocks automated requests or returns an incomplete response, SkyeFlare preserves the last verified baseline rather than displaying broken prices.</li>
+              <li>&bull; <strong>Schema Validation:</strong> Every registry update verifies introductory rate, billing term length, renewal rate, and money-back guarantee fields before publishing.</li>
+              <li>&bull; <strong>Curated Stability:</strong> Pricing baselines are reviewed manually rather than overwritten by unverified scraping, keeping published comparisons accurate and predictable.</li>
               <li>&bull; <strong>Zero Fake Codes:</strong> We explicitly separate verified alphanumeric codes (such as Namecheap's monthly promo hub) from auto-applied checkout offers.</li>
             </ul>
           </section>
@@ -196,9 +190,6 @@
               <div class="ad-slot-box">
                 <div class="pp-hb" data-slot="pp-300x250" data-sizes="300x250"></div>
               </div>
-              <div class="ad-slot-box ad-desktop-only">
-                <div class="pp-hb" data-slot="na-336x280" data-sizes="336x280"></div>
-              </div>
               <div class="ad-slot-box ad-mobile-only">
                 <div class="pp-hb" data-slot="pp-320x100" data-sizes="320x100"></div>
               </div>
@@ -224,21 +215,6 @@
               </div>
               <div class="ad-slot-box ad-mobile-only">
                 <div class="pp-hb" data-slot="pp-320x50" data-sizes="320x50"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="ad-slot-frame" aria-label="Advertisement">
-            <span class="ad-label">ADVERTISEMENT</span>
-            <div class="ad-unit-stack">
-              <div class="ad-video-wrap">
-                <div class="pp-hb" data-slot="na-video" data-format="video" data-sizes="640x360"></div>
-              </div>
-              <div class="ad-slot-box ad-desktop-only">
-                <div class="pp-hb" data-slot="na-728x90" data-sizes="728x90"></div>
-              </div>
-              <div class="ad-slot-box ad-mobile-only">
-                <div class="pp-hb" data-slot="na-320x50" data-sizes="320x50"></div>
               </div>
             </div>
           </div>
@@ -272,25 +248,8 @@
 
           <div class="ad-slot-frame" aria-label="Advertisement">
             <span class="ad-label">ADVERTISEMENT</span>
-            <div class="ad-unit-row">
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="pp-250x250" data-sizes="250x250"></div>
-              </div>
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="na-300x250" data-sizes="300x250"></div>
-              </div>
-              <div class="ad-slot-box ad-desktop-only">
-                <div class="pp-hb" data-slot="gp-336x280" data-sizes="336x280"></div>
-              </div>
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="na-250x250" data-sizes="250x250"></div>
-              </div>
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="gp-300x250" data-sizes="300x250"></div>
-              </div>
-              <div class="ad-slot-box ad-mobile-only">
-                <div class="pp-hb" data-slot="gp-320x50" data-sizes="320x50"></div>
-              </div>
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="pp-250x250" data-sizes="250x250"></div>
             </div>
           </div>
         </div>
@@ -331,16 +290,8 @@
 
           <div class="ad-slot-frame ad-desktop-only" aria-label="Advertisement">
             <span class="ad-label">ADVERTISEMENT</span>
-            <div class="ad-unit-stack">
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="pp-300x600" data-sizes="300x600"></div>
-              </div>
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="na-300x600" data-sizes="300x600"></div>
-              </div>
-              <div class="ad-slot-box">
-                <div class="pp-hb" data-slot="gp-300x600" data-sizes="300x600"></div>
-              </div>
+            <div class="ad-slot-box">
+              <div class="pp-hb" data-slot="pp-300x600" data-sizes="300x600"></div>
             </div>
           </div>
 
@@ -366,16 +317,8 @@
                   </script>
                 </div>
               </div>
-              <div class="ad-unit-row">
-                <div class="ad-slot-box">
-                  <div class="pp-hb" data-slot="pp-160x600" data-sizes="160x600"></div>
-                </div>
-                <div class="ad-slot-box">
-                  <div class="pp-hb" data-slot="na-160x600" data-sizes="160x600"></div>
-                </div>
-                <div class="ad-slot-box">
-                  <div class="pp-hb" data-slot="gp-160x600" data-sizes="160x600"></div>
-                </div>
+              <div class="ad-slot-box">
+                <div class="pp-hb" data-slot="pp-160x600" data-sizes="160x600"></div>
               </div>
             </div>
           </div>
@@ -400,16 +343,8 @@
 
         <div class="ad-slot-frame ad-wide-desktop" aria-label="Advertisement">
           <span class="ad-label">ADVERTISEMENT</span>
-          <div class="ad-unit-stack">
-            <div class="ad-slot-box">
-              <div class="pp-hb" data-slot="pp-970x90" data-sizes="970x90"></div>
-            </div>
-            <div class="ad-slot-box">
-              <div class="pp-hb" data-slot="gp-970x250" data-sizes="970x250"></div>
-            </div>
-            <div class="ad-slot-box">
-              <div class="pp-hb" data-slot="na-970x90" data-sizes="970x90"></div>
-            </div>
+          <div class="ad-slot-box">
+            <div class="pp-hb" data-slot="pp-970x90" data-sizes="970x90"></div>
           </div>
         </div>
       </div>
@@ -442,10 +377,13 @@
           </div>
         </div>
 
-        <div class="mt-8 ad-slot-frame ad-desktop-only" aria-label="Advertisement">
+        <div class="mt-8 ad-slot-frame" aria-label="Advertisement">
           <span class="ad-label">ADVERTISEMENT</span>
-          <div class="ad-slot-box">
-            <div class="pp-hb" data-slot="gp-728x90" data-sizes="728x90"></div>
+          <div class="ad-slot-box ad-desktop-only">
+            <div class="pp-hb" data-slot="pp-728x90" data-sizes="728x90"></div>
+          </div>
+          <div class="ad-slot-box ad-mobile-only">
+            <div class="pp-hb" data-slot="pp-320x50" data-sizes="320x50"></div>
           </div>
         </div>
 

@@ -1,0 +1,196 @@
+<!-- Rectangle1 (200x200, 300x50, 300x100, 300x250) -->
+<script>
+(function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<div id="gpt-passback1">
+  <script>
+    window.googletag = window.googletag || {cmd: []};
+    googletag.cmd.push(function() {
+    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle1', [[200, 200], [300, 50], [300, 100], [300, 250]], 'gpt-passback1').addService(googletag.pubads());
+    googletag.enableServices();
+    googletag.display('gpt-passback1');
+    });
+  </script>
+</div>
+
+<!-- Rectangle2 (216x54, 320x50, 320x100, 336x280) -->
+<script>
+(function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<div id="gpt-passback2">
+  <script>
+    window.googletag = window.googletag || {cmd: []};
+    googletag.cmd.push(function() {
+    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_rectangle2', [[320, 50], [320, 100], [216, 54], [336, 280]], 'gpt-passback2').addService(googletag.pubads());
+    googletag.enableServices();
+    googletag.display('gpt-passback2');
+    });
+  </script>
+</div>
+
+<!-- Halfpage (120x600, 160x600, 300x600) -->
+<script>
+(function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<div id="gpt-passback3">
+  <script>
+    window.googletag = window.googletag || {cmd: []};
+    googletag.cmd.push(function() {
+    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_halfpage', [[120, 600], [300, 600], [160, 600]], 'gpt-passback3').addService(googletag.pubads());
+    googletag.enableServices();
+    googletag.display('gpt-passback3');
+    });
+  </script>
+</div>
+
+<!-- Billboard (728x90, 970x90, 970x250) -->
+<script>
+(function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<div id="gpt-passback4">
+  <script>
+    window.googletag = window.googletag || {cmd: []};
+    googletag.cmd.push(function() {
+    googletag.defineSlot('/23315717725/skyeflare.com/skyeflare.com_billboard', [[728, 90], [970, 250], [970, 90]], 'gpt-passback4').addService(googletag.pubads());
+    googletag.enableServices();
+    googletag.display('gpt-passback4');
+    });
+  </script>
+</div>
+
+<!-- Anchor (Anchor · bottom of page) -->
+<script>
+(function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+    <script>
+      window.googletag = window.googletag || {cmd: []};
+      var anchorSlot;
+      googletag.cmd.push(function() {
+        anchorSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_anchor', googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR);
+        anchorSlot.addService(googletag.pubads());
+        googletag.pubads().enableSingleRequest();
+        googletag.enableServices();
+        googletag.display(anchorSlot);
+      });
+    </script>
+
+<!-- Interstitial (Full-screen interstitial) -->
+<script>
+(function(){if(window.__ppMiTrack)return;window.__ppMiTrack=1;var S="516576b1-0e12-44e8-8b6b-4e5d08fe7e53",U="https://pubpremier.me/api/ads/mi-event",q=[],t,T0=Date.now(),I=0;
+["scroll","mousemove","touchstart","keydown","pointerdown"].forEach(function(x){addEventListener(x,function(){I=1},{passive:true,once:true})});
+function f(){if(!q.length)return;var b=JSON.stringify({s:S,e:q.splice(0,60),q:{w:navigator.webdriver?1:0,t:Date.now()-T0,u:I,r:(document.referrer||"").split("/")[2]||""}});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,mode:"no-cors"});}catch(x){}}
+function n(s){var p=s.getAdUnitPath().split("/").pop()||"",i=p.lastIndexOf("_");return(i>-1?p.slice(i+1):p).toLowerCase().slice(0,40);}
+function a(s,k){q.push([n(s),k]);if(q.length>=50)f();clearTimeout(t);t=setTimeout(f,5000);}
+window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){var p=googletag.pubads();
+p.addEventListener("slotRequested",function(e){a(e.slot,"r")});
+p.addEventListener("slotRenderEnded",function(e){a(e.slot,e.isEmpty?"u":"i")});
+p.addEventListener("impressionViewable",function(e){a(e.slot,"v")});});
+addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")f()});addEventListener("pagehide",f);})();
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+    <script>
+      window.googletag = window.googletag || {cmd: []};
+      var interstitialSlot;
+      googletag.cmd.push(function() {
+        interstitialSlot = googletag.defineOutOfPageSlot('/23315717725/skyeflare.com/skyeflare.com_interstitial',googletag.enums.OutOfPageFormat.INTERSTITIAL);
+        interstitialSlot.addService(googletag.pubads());
+        googletag.pubads().enableSingleRequest();
+        googletag.pubads().set('page_url', 'https://skyeflare.com');
+        googletag.enableServices();
+        googletag.display(interstitialSlot);
+      });
+</script>
+
+<!-- Pub Premier 300×250 (300x250) -->
+<div class="pp-hb" data-slot="pp-300x250" data-sizes="300x250"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 336×280 (336x280) -->
+<div class="pp-hb" data-slot="pp-336x280" data-sizes="336x280"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 728×90 (728x90) -->
+<div class="pp-hb" data-slot="pp-728x90" data-sizes="728x90"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 970×90 (970x90) -->
+<div class="pp-hb" data-slot="pp-970x90" data-sizes="970x90"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 970×250 (970x250) -->
+<div class="pp-hb" data-slot="pp-970x250" data-sizes="970x250"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 300×600 (300x600) -->
+<div class="pp-hb" data-slot="pp-300x600" data-sizes="300x600"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 160×600 (160x600) -->
+<div class="pp-hb" data-slot="pp-160x600" data-sizes="160x600"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 250×250 (250x250) -->
+<div class="pp-hb" data-slot="pp-250x250" data-sizes="250x250"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 320×50 (320x50) -->
+<div class="pp-hb" data-slot="pp-320x50" data-sizes="320x50"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier 320×100 (320x100) -->
+<div class="pp-hb" data-slot="pp-320x100" data-sizes="320x100"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
+
+<!-- Pub Premier Video (outstream) (640x360) -->
+<div class="pp-hb" data-slot="pp-video" data-format="video" data-sizes="640x360"></div>
+<script async src="https://publisher.pubpremier.me/pp-hb.js"></script>
